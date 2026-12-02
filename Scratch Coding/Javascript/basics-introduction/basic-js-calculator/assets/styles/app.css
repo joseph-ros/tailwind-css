@@ -2,6 +2,13 @@
   box-sizing: border-box;
 }
 
+html,
+body {
+  overflow: hidden;
+  height: 100%;
+  margin: 0;
+}
+
 html {
   font-family: 'Roboto', open-sans;
 }
@@ -17,6 +24,12 @@ header {
   text-align: center;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.26);
   width: 100%;
+  position: relative;
+  z-index: 10;
+}
+
+#calculator {
+  margin-top: -12rem !important;
 }
 
 #results,
@@ -24,7 +37,7 @@ header {
   margin: 2rem auto;
   width: 40rem;
   max-width: 90%;
-  border: 1px solid #023d6d;
+  border: 3px solid #023d6d;
   border-radius: 10px;
   padding: 1rem;
   color: #023d6d;
@@ -83,4 +96,45 @@ header {
 #calc-actions {
   margin-top: 1rem;
   text-align: center;
+}
+
+#circle-bg-1 {
+  position: relative;
+  width: 30rem;
+  margin-top: -13rem !important;
+  margin-left: -13rem !important;
+  z-index: 1;
+}
+
+#circle-bg-2 {
+  float: right;
+  width: 30rem;
+  margin-bottom: -13rem !important;
+  margin-right: -13rem !important;
+  z-index: 1;
+}
+
+@media (max-width: 767px) {
+  #circle-bg-1, #circle-bg-2 {
+    display: none;
+  }
+
+  #calculator {
+    margin-top: 5rem !important;
+  }
+
+  #calc-actions {
+    max-width: 15rem !important;
+    margin: 0 auto !important;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1125px) {
+  #circle-bg-1 {
+    display: none;
+  }
+
+  #calculator {
+    margin-top: 5rem !important;
+  }
 }
