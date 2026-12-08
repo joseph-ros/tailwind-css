@@ -77,14 +77,22 @@ header {
   outline: none;
 }
 
+#input-number {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
 #calculator button:hover,
 #calculator button:active {
   background: #084f88;
   border-color: #084f88;
 }
 
+
+
 #calc-actions button {
   width: 5rem;
+  max-width: 100%;
   height: 5rem;
   font-size: 2rem;
   margin-top: 1rem;
@@ -96,6 +104,21 @@ header {
 #calc-actions {
   margin-top: 1rem;
   text-align: center;
+}
+
+#calc-link-sect {
+  margin-top: 10rem;
+  text-align: center;
+}
+
+#calc-link {
+  font-size: 1.5rem;
+  z-index: 100;
+  color: #029BE5;
+}
+
+#calc-link:focus {
+  color: #029BE5;
 }
 
 #circle-bg-1 {
@@ -111,9 +134,11 @@ header {
   width: 30rem;
   margin-bottom: -13rem !important;
   margin-right: -13rem !important;
+  margin-top: -10rem !important;
   z-index: 1;
 }
 
+/* Phone */
 @media (max-width: 767px) {
   #circle-bg-1, #circle-bg-2 {
     display: none;
@@ -129,9 +154,15 @@ header {
   }
 }
 
+
+/* Tablet or Ipad */
 @media (min-width: 768px) and (max-width: 1125px) {
   #circle-bg-1 {
     display: none;
+  }
+
+  #circle-bg-2 {
+    margin-top: -10rem;
   }
 
   #calculator {
