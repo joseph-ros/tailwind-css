@@ -1,3 +1,17 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  height: 100dvh;
+  width: 100vw;
+  overflow: hidden;
+}
+
 html {
   font-family: sans-serif;
 }
@@ -11,14 +25,17 @@ h2 {
   margin: 1rem 0.5rem;
 }
 
+abbr {
+  text-decoration: none;
+}
+
 progress {
   -webkit-appearance: none;
   -moz-appearance: none;
   appearance: none;
   width: 80%;
   height: 2rem;
-  color: #ff0062;
-  border: 1px solid #a927f5;
+  border: 1px solid #ccc;
 }
 
 progress[value]::-webkit-progress-bar,
@@ -28,19 +45,41 @@ progress[value] {
 }
 
 progress[value]::-webkit-progress-value {
-  background-color: #a927f5;
   transition: all 0.2s ease-out;
 }
 
 progress[value]::-moz-progress-bar {
-  background-color: #a927f5;
   transition: all 0.2s ease-out;
+}
+
+#monster-health {
+  border-color: #E74C3C;
+}
+
+#monster-health::-webkit-progress-value {
+  background-color: #E74C3C;
+}
+
+#monster-health::-moz-progress-bar {
+  background-color: #E74C3C;
+}
+
+#player-health {
+  border-color: #2ECC71;
+}
+
+#player-health::-webkit-progress-value {
+  background-color: #2ECC71;
+}
+
+#player-health::-moz-progress-bar {
+  background-color: #2ECC71;
 }
 
 button {
   font: inherit;
-  background: #ff0062;
-  border: 1px solid #ff0062;
+  background: #E74C3C;
+  border: 1px solid #E74C3C;
   color: white;
   padding: 1rem 2rem;
   border-radius: 6px;
@@ -55,12 +94,14 @@ button:focus {
 
 button:hover,
 button:active {
-  background: #a927f5;
-  border-color: #a927f5;
+  background: #D35400;
+  border-color: #D35400;
 }
 
 #monster-game {
   margin-top: 10rem;
+  z-index: 10;
+  position: relative;
 }
 
 #health-levels,
@@ -77,15 +118,23 @@ button:active {
 #controls {
   display: flex;
   flex-direction: column;
+  font-weight: 900;
 }
 
 #bonus-life {
   font-weight: bold;
   color: white;
-  background: #ff0062;
-  border: 1px solid #ff0062;
+  background: #2ECC71;
+  border: 1px solid #2ECC71;
   padding: 0.15rem 0.5rem;
   border-radius: 10px;
   text-align: center;
   margin: 0 0.5rem;
+}
+
+#monster-scratch {
+  margin-top: -48rem;
+  margin-left: 30rem;
+  height: 60rem;
+  width: auto;
 }
